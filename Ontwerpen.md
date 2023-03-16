@@ -16,10 +16,10 @@ Hieronder heb ik V1 van mijn schets. Ik heb hier niet op mijn iPad getekend dus 
 
 ## V2 van de schets
 
-| Schets  | Eerste versie |
+| Grid breakdown  | Schets v2 |
 | :---: | :---: |
-| <img width="400" src=""> | <img width="600" src=""> |
+| <img width="400" src="https://user-images.githubusercontent.com/64197688/225712430-5bd608be-7a70-4744-9a11-0bc86671980d.png"> | <img width="600" src="https://user-images.githubusercontent.com/64197688/225712445-63d68f20-9419-4412-bb6f-c73a3a0adbd6.png"> |
 | Schets op papier - soort portrait  | Content Cell  
-![Schets-grid-v2](https://user-images.githubusercontent.com/64197688/225712430-5bd608be-7a70-4744-9a11-0bc86671980d.png)
-![Schets-v2](https://user-images.githubusercontent.com/64197688/225712445-63d68f20-9419-4412-bb6f-c73a3a0adbd6.png)
+![Schets-grid-v2]()
+![Schets-v2]()
 
