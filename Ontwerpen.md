@@ -11,7 +11,7 @@ Hieronder heb ik V1 van mijn schets. Ik heb hier niet op mijn iPad getekend dus 
 | Schets  | Eerste versie |
 | :---: | :---: |
 | <img width="400" src="https://user-images.githubusercontent.com/64197688/224259763-15c37ed9-7b2c-4f68-90e3-16eaac4942ff.jpeg"> | <img width="600" src="https://user-images.githubusercontent.com/64197688/224271789-e3156774-0629-40c5-97a1-960fc7647e64.png"> |
-| Schets op papier - soort portrait  | Content Cell  |
+| Schets op papier - soort portrait  | Hi-Fi picture  |
 
 
 ## V2 van de schets
@@ -19,6 +19,6 @@ Hieronder heb ik V1 van mijn schets. Ik heb hier niet op mijn iPad getekend dus 
 | Grid breakdown  | Schets v2 |
 | :---: | :---: |
 | <img width="400" src="https://user-images.githubusercontent.com/64197688/225712430-5bd608be-7a70-4744-9a11-0bc86671980d.png"> | <img width="600" src="https://user-images.githubusercontent.com/64197688/225712445-63d68f20-9419-4412-bb6f-c73a3a0adbd6.png"> |
-| Schets op papier - soort portrait  | Content Cell  
+| Breakdown van grid template | Redesigned grid template
 
 
