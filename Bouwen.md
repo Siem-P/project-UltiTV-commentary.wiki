@@ -1,6 +1,5 @@
-# Bouwen
 
-##
+## Voorbereiding VSC
 
 ### Mappenstructuur
 
