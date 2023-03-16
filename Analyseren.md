@@ -3,7 +3,7 @@
 ## User story
 Ik heb gekozen voor de volgende user story:
 
-> "As a commentator I want to be able to see more details about a single game I will be commentating on, so that I can prepare in advance."
+> "#14 As a commentator I want to be able to see more details about a single game I will be commentating on, so that I can prepare in advance."
 
 ## Briefing/Debriefing
 
