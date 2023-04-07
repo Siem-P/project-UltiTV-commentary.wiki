@@ -39,10 +39,12 @@ Verdere onderdelen die meegeleverd worden:
 Als inhoud van de geredesignde commentary view, wordt als content de huidige api data gebruikt. Dit bestaat uit data van de wedstrijd, speler info en een scoreboard
 
 ## Randvoorwaarden
-Huisstijl van UltiTv
-Snelle laadtijd
-Tablet/desktop responsiveness
-Doelgroep
+* Huisstijl van UltiTv
+* Snelle laadtijd
+* Tablet/desktop responsiveness
+
+
+## Doelgroep
 De doelgroep bestaat uit commentatoren van ultimate frisbee wedstrijden.
 
 ## Best practices analyse
